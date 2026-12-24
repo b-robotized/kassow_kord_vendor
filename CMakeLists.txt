@@ -18,7 +18,7 @@ include(FetchContent)
 FetchContent_Declare(
     kord_api
     GIT_REPOSITORY  git@code.b-robotized.com:b-controlled-box/forks/kord-api.git
-    GIT_TAG         fix/version-override
+    GIT_TAG         fix/version-override-3.1.0
     GIT_SHALLOW     true
 )
 
